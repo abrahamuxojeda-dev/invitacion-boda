@@ -1,43 +1,30 @@
-# Astro Starter Kit: Minimal
+# 💍 Invitación Digital de Boda
 
-```sh
-npm create astro@latest -- --template minimal
-```
+<div align="center">
+  <img src="https://img.shields.io/badge/Status-Production-success?style=for-the-badge&logo=vercel&logoColor=white" alt="Status Production">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</div>
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+---
 
-## 🚀 Project Structure
+## 🤵‍♂️👰‍♀️ Sobre el Proyecto
 
-Inside of your Astro project, you'll see the following folders and files:
+Este repositorio contiene el código fuente de una **invitación digital e interactiva de bodas**. Diseñada con un enfoque moderno, elegante y completamente *responsive*, busca sustituir o complementar las invitaciones tradicionales de papel, ofreciendo a los invitados una experiencia fluida desde cualquier dispositivo móvil o de escritorio.
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+---
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## 🛠️ Características Principales
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+* **Visualización de Detalles:** Secciones dedicadas para la fecha, hora, locación del evento y código de vestimenta.
+* **Contador regresivo (Countdown):** Temporizador interactivo en tiempo real mediante JavaScript que muestra los días, horas y minutos restantes para el gran día.
+* **Integración con Mapas:** Botones con enlaces directos a Google Maps o Waze para facilitar la llegada de los invitados a la iglesia y al salón.
+* **Confirmación de Asistencia (RSVP):** Formulario o enlace directo automatizado (por ejemplo, hacia WhatsApp o un servicio de formularios) para que los invitados confirmen sus pases de forma rápida.
+* **Mesa de Regalos:** Información clara sobre las opciones de regalos (Liverpool, Amazon, cuentas bancarias, etc.).
 
-Any static assets, like images, can be placed in the `public/` directory.
+---
 
-## 🧞 Commands
+## 📸 Estructura del Sitio
 
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+<details>
+<summary><b>📐 Ver mapa visual de la interfaz (Secciones)</b></summary>
